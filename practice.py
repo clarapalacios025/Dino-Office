@@ -1,7 +1,5 @@
 """A predefined Python lesson that creates real files and runs real tests.
 
-This is a teaching example, not an AI assistant pretending to write new code.
-"""
 
 import subprocess
 import sys
