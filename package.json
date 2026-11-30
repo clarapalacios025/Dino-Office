@@ -1,0 +1,13 @@
+{
+  "name": "dino-team",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 server.py",
+    "test": "python3 -m unittest discover -s test -p 'test_*.py' -v",
+    "test:office": "node --test test/office-traffic.test.mjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  }
+}
